@@ -131,5 +131,5 @@ Este projeto tem como objetivo desenvolver uma solução em Business Intelligenc
 | 00 | 02/09/2026 | Concluído | [Vídeo de Entendimento](https://youtu.be/Aowro9H3gIs?feature=shared) |
 | 01 | 30/09/2026 | Concluído | [📊 Dashboard](https://app.powerbi.com/groups/me/reports/5dc83e98-8aa2-4fde-b3b8-b1aaf7e07ff3/7b406de1e54872c1e6a9?experience=power-bi) • [🎨 Protótipo](https://sprintcodersfatec.my.canva.site/) • [🐍 MVP](https://colab.research.google.com/drive/1_nKwH3hCgXDIKo3hJ1kF44gpSxH5-2LS?usp=sharing) |
 | 02 | 28/10/2026 | Concluído | [📊 Dashboard](https://app.powerbi.com/groups/me/reports/7fdc52a4-f991-4235-8927-aaa9f7cdd7c1/c917122f4c2d82261a51?experience=power-bi) • [📄 Relatório](Relat%C3%B3rio%20de%20API.docx) • [🐍 MVP](https://colab.research.google.com/github/Lucasdz-7/Projeto-Integrador-4/blob/main/C%C3%B3digoAPI4.ipynb) |
-| 03 | 25/11/2026 | A fazer | |
+| 03 | 25/11/2026 | Concluído | | [📊 Dashboard](https://app.powerbi.com/view?r=eyJrIjoiOWM1NTBjNTktNGM2ZS00MTVhLWIwMzYtYmE3NmViNzI1YjllIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9) • [📄 Relatório](https://centropaulasouza-my.sharepoint.com/:w:/g/personal/samira_silva_aluno_cps_sp_gov_br/cQpsOGhRcQ5LQ6-KILWcLrY1EgUCkNQBSXCMsDcZ7bcHjYCqlA) • [🐍 YOUTUBE](https://youtu.be/OopvKaC476A?feature=shared) |
 | Feira de Soluções | 03/12/2026 | A fazer | |
